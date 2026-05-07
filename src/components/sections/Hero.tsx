@@ -171,6 +171,8 @@ export function Hero() {
           </div>
         </motion.div>
       </div>
+      {/* <VideoSection /> */}
     </section>
+    
   );
 }
